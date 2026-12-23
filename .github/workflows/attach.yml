@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          curl -fL --retry 3 -o Ragasmart-News-1.1.0.apk.zip "https://filebin.net/ragasmart110c/Ragasmart-News-1.1.0.apk.zip"
+          curl -fL --retry 3 -o Ragasmart-News-1.1.0.apk.zip "https://filebin.net/ragasmart110d/Ragasmart-News-1.1.0.apk.zip"
           mv Ragasmart-News-1.1.0.apk.zip Ragasmart-News-1.1.0.apk
           sha256sum Ragasmart-News-1.1.0.apk
           gh release upload v1.1.0 Ragasmart-News-1.1.0.apk update.json --clobber --repo "${{ github.repository }}"
