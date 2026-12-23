@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "version_code": 2,
+  "apk_url": "https://github.com/mackar83-sudo/ragasmart-news/releases/download/v1.1.0/Ragasmart-News-1.1.0.apk",
+  "notes": [
+    "UK map for the whole country, sharp at 4K and 8K, with every town and city",
+    "Live power cuts from the networks' official feeds, on the map and in a list",
+    "Grey warfare watch: official and news items, confirmed or unconfirmed",
+    "Updates check in Settings"
+  ]
+}
