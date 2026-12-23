@@ -1,13 +1,14 @@
 {
-  "version": "1.1.1",
-  "version_code": 3,
-  "version_name": "1.1.1",
-  "apk_url": "https://github.com/mackar83-sudo/ragasmart-news/releases/download/v1.1.1/Ragasmart-News-1.1.1.apk",
-  "size": 44576567,
-  "sha256": "aab4360d2edb906bef43ae441e1138afc76bc1b8c97264b7cae72b50d9059877",
+  "version": "1.2.0",
+  "version_code": 4,
+  "version_name": "1.2.0",
+  "apk_url": "https://github.com/mackar83-sudo/ragasmart-news/releases/download/v1.2.0/Ragasmart-News-1.2.0.apk",
+  "size": 44577399,
+  "sha256": "8de1ab2bd3c2fea6d2148f5e5cf0bfc6d898b10897aa6a4f351dd3447e3c65a4",
   "notes": [
-    "Grey warfare watch filter is tighter: it matches whole words and fuller phrases, so unrelated news stories stay out.",
-    "BBC and general government feeds use a narrower list, on the headline only.",
-    "Maps, outages, weather and the rest are unchanged."
+    "Refined look: soft card shadows, coloured status bars on outage and watch cards, shared button style, clearer bottom bar.",
+    "Outages summary shows live cuts, homes off and update time at a glance.",
+    "Watch tab gains an All / Confirmed / News switch. Refresh and Check show a working state.",
+    "The map info card opens the Weather tab. Screen changes are shorter and calmer."
   ]
 }
