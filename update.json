@@ -1,11 +1,13 @@
 {
-  "version": "1.1.0",
-  "version_code": 2,
-  "apk_url": "https://github.com/mackar83-sudo/ragasmart-news/releases/download/v1.1.0/Ragasmart-News-1.1.0.apk",
+  "version": "1.1.1",
+  "version_code": 3,
+  "version_name": "1.1.1",
+  "apk_url": "https://github.com/mackar83-sudo/ragasmart-news/releases/download/v1.1.1/Ragasmart-News-1.1.1.apk",
+  "size": 44576567,
+  "sha256": "aab4360d2edb906bef43ae441e1138afc76bc1b8c97264b7cae72b50d9059877",
   "notes": [
-    "UK map for the whole country, sharp at 4K and 8K, with every town and city",
-    "Live power cuts from the networks' official feeds, on the map and in a list",
-    "Grey warfare watch: official and news items, confirmed or unconfirmed",
-    "Updates check in Settings"
+    "Grey warfare watch filter is tighter: it matches whole words and fuller phrases, so unrelated news stories stay out.",
+    "BBC and general government feeds use a narrower list, on the headline only.",
+    "Maps, outages, weather and the rest are unchanged."
   ]
 }
